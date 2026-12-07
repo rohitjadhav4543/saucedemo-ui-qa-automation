@@ -1,6 +1,6 @@
 # Sauce Demo UI Testing & QA Automation
 
-Playwright | TypeScript | GitHub Actions | GitHub Copilot | Playwright MCP**
+**Playwright | TypeScript | GitHub Actions | GitHub Copilot | Playwright MCP**
 
 [![Playwright Tests](https://github.com/rohitjadhav4543/saucedemo-ui-qa-automation/actions/workflows/playwright.yml/badge.svg)](https://github.com/rohitjadhav4543/saucedemo-ui-qa-automation/actions/workflows/playwright.yml)
 
