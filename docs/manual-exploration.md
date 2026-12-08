@@ -55,6 +55,10 @@ The following login scenarios were manually tested using `standard_user`.
 ### Login Testing Assessment
 
 All six investigated login scenarios passed according to the manual observations.
+These detailed manual login scenarios were performed with `standard_user`;
+this section does not document manual login verification for the other four
+accounts. The five-account login coverage is recorded separately in the
+automated SD-SAN-01 Playwright results.
 
 Additional documentation:
 
@@ -249,10 +253,9 @@ load, not that each image matches its product.
 
 **Evidence:**
 
-Manual screenshot: pending; no corresponding file is present under
-`evidence/manual/`. The Playwright failure screenshot for `problem_user`
-contains the dog images and is referenced in `docs/bug-reports.md`, but it is
-an automation artifact, not manual evidence.
+Manual screenshot: [evidence/manual/problem-user-product-images.png](../evidence/manual/problem-user-product-images.png).
+The separate Playwright failure screenshot for `problem_user` is automation
+evidence, not a substitute for this manual capture.
 
 **Evidence Location:** evidence/manual/
 
@@ -393,7 +396,7 @@ Note: Completion of exploration does not automatically mean that all investigate
 |---|---|---|---|---|
 | M-BUG-001 | Empty-cart checkout navigation | standard_user | High (Provisional) | Partial |
 | M-BUG-002 / SD-BUG-01 | Inventory-page removal does not update cart state | problem_user, error_user | Medium (Proposed) | Manually reproduced; Playwright assertion also failed |
-| M-BUG-003 / SD-BUG-02 | Same dog image across inventory product cards | problem_user | Medium (Proposed) | Manually reproduced; manual screenshot pending |
+| M-BUG-003 / SD-BUG-02 | Same dog image across inventory product cards | problem_user | Medium (Proposed) | Manually reproduced; screenshot available at `evidence/manual/problem-user-product-images.png` |
 | M-BUG-004 | Slow inventory rendering | performance_glitch_user | To Be Determined | Measurement pending |
 | M-BUG-005 | Whitespace-only checkout inputs | standard_user | High (Provisional) | Observed |
 
@@ -460,8 +463,9 @@ All five supplied users have been explored to varying degrees.
 1. Determine whether an empty-cart checkout can reach final order confirmation.
 2. Capture quantitative performance measurements.
 3. Complete detailed visual_user findings.
-4. Capture/store manual screenshots for SD-BUG-01 and SD-BUG-02; the manual
-   evidence folder currently contains no files.
+4. Capture/store a manual screenshot for SD-BUG-01; no manual removal
+  screenshot is currently recorded. The SD-BUG-02 manual image screenshot
+  is available at `evidence/manual/problem-user-product-images.png`.
 5. Obtain QA review of the proposed severity and baseline-derived expected
    result for inventory-page removal.
 

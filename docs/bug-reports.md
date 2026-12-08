@@ -133,7 +133,7 @@ QA should review the impact and severity.
 
 ### Evidence
 
-Manual screenshot:
+Manual screenshot (verified present):
 `evidence/manual/problem-user-product-images.png`
 
 The Playwright failure screenshot for `problem_user` also visibly shows the
