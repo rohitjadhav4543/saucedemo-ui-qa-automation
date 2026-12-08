@@ -318,4 +318,4 @@ These limitations are documented rather than hidden or represented as successful
 
 The goal of this assignment is to demonstrate practical QA engineering skills through structured test design, manual investigation, maintainable Playwright automation, AI-assisted exploration, evidence-based defect reporting, and CI integration.
 
-**Test quality and accurate reporting are prioritized over obtaining a green test result by hiding application failures.
+**Test quality and accurate reporting are prioritized over obtaining a green test result by hiding application failures.**
